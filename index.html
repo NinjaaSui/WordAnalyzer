@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>📝 Text Analyzer</h1>
+        <div class="btns-container">
+            <button class="clear_btn" onclick="clearText()">Clear</button>
+            <button class="add-btn" onclick="generateText()">Add Random Text</button>
+            <button class="plus-btn" onclick="zoomInText()">Bigger Text</button>
+            <button class="minus-btn" onclick="zoomOutText()">Smaller Text</button>
+        </div>
+        <textarea id="text-input" placeholder="Type your text here..."></textarea>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number" id="word-count">0</div>
+                <div>Words</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="char-count">0</div>
+                <div>Characters</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="line-count">0</div>
+                <div>Lines</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

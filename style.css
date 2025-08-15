@@ -1,0 +1,116 @@
+body {
+  font-family: Dubai;
+  background: lightblue;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #2d3436;
+}
+
+.clear_btn {
+  padding: 10px 15px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.clear_btn:hover {
+  background: #c0392b;
+}
+
+.add-btn {
+  padding: 10px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #2980b9;
+}
+
+.plus-btn {
+  padding: 10px 15px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.plus-btn:hover {
+  background: #27ae60;
+}
+
+.minus-btn {
+  padding: 10px 15px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.minus-btn:hover {
+  background: #c0392b;
+}
+
+.btns-container {
+  text-align: center;
+}
+
+textarea {
+  width: 95%;
+  height: 150px;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  resize: vertical;
+}
+
+textarea:focus {
+  border-color: #74b9ff;
+  outline: none;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stat {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 10px;
+  margin: 0 5px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.stat-number {
+  font-size: 25px;
+  font-weight: bold;
+  color: #2d3436;
+}
